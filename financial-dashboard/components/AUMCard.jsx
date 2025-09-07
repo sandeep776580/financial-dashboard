@@ -1,0 +1,1 @@
+export default function AUMCard(){return <div>AUM</div>}
